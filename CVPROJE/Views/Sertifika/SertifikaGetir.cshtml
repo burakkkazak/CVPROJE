@@ -1,0 +1,18 @@
+﻿@model CVPROJE.Models.Entity.TblSertifikalarım
+@{
+    ViewBag.Title = "SertifikaGetir";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<br />
+<h4> Sertifika  Düzenleme Sayfası</h4>
+<br />
+<form method="post">
+    @Html.Label("Sertifika açıklaması")
+    @Html.TextBoxFor(x => x.Sertifika, new { @class = "form-control" })
+    <br />
+    <button class=" btn btn-outline-info">Güncelle</button>
+    <a href="/Sertifika/SertifikaSil/@ViewBag.d" class="btn btn-outline-danger">Sil</a>
+</form>
+
+
